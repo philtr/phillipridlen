@@ -16,7 +16,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y libmagickwand-dev imagemagick
       - name: "Standard Ruby"
-        uses: "standardrb/standard-ruby-action@v1"
+        uses: "standardrb/standard-ruby-action@v1.6.0"
         with:
           ruby-version: "4.0"
           autofix: false
